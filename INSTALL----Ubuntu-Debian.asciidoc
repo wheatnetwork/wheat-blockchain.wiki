@@ -13,12 +13,15 @@ sudo apt install git -y
 
 # Checkout the source and install
 git clone https://github.com/wheatnetwork/wheat-blockchain.git
+
 cd wheat-blockchain
 
 
 sh install.sh
+
 . ./activate
 
 wheat init
+
 wheat start node
 
