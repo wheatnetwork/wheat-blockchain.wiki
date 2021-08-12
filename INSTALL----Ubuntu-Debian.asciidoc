@@ -15,7 +15,6 @@ git clone https://github.com/wheatnetwork/wheat-blockchain.git
 cd wheat-blockchain
 
 sh install.sh
-
 . ./activate
 
 wheat init
